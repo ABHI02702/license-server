@@ -1,0 +1,12 @@
+#E:\APPLICATION\AKS AI\requirements.txt
+
+google-generativeai
+pytesseract
+speechrecognition
+gtts
+pygame
+deep-translator
+opencv-python
+numpy
+Pillow
+flask
